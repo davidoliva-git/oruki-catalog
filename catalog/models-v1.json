@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "catalog_version": 1,
+  "generated_at": "2026-12-02T00:00:00Z",
+  "models": [
+    {
+      "id": "amazon-ergo",
+      "family": "Amazon Ergo",
+      "provider": "huggingface",
+      "author": "Amazon Frontier Model Research",
+      "added_at": "2026-12-02T00:00:00Z",
+      "original_release_date": "2026-12-01",
+      "manufacturer_logo": "model-icons/providers/amazon-logo-squid-ink-smile-orange.png",
+      "provider_logo": "model-icons/lobe/huggingface.svg",
+      "official_url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "license": "Amazon Ergo Open-Weights License",
+      "license_url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+      "architecture": "Mixture-of-experts transformer",
+      "experts": "256 routed; 8 active per token; 1 shared",
+      "parameters": "1.1T total; 55B active per token",
+      "context_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "capabilities": ["text-generation", "coding", "agents"],
+      "modalities": ["text"],
+      "localized_description": {
+        "en": "An open-weights frontier model for software engineering and agentic workflows. The official Hugging Face repositories provide downloadable weights; Oruki does not currently include a verified compatible runtime for Ergo.",
+        "es": "Modelo de pesos abiertos para ingeniería de software y flujos agénticos. Los repositorios oficiales de Hugging Face ofrecen los pesos descargables; Oruki todavía no incluye un motor compatible verificado para Ergo."
+      },
+      "provenance": "official",
+      "catalog_availability": "available",
+      "weights_downloadable": true,
+      "inference_ready": false,
+      "cloud_available_in_existing_provider": false,
+      "minimum_oruki_version": "3.9.8.45",
+      "minimum_runtime_version": null,
+      "news": {"featured": true, "badge_days": 14, "announcement": true},
+      "variants": [
+        {
+          "id": "mxfp4",
+          "label": "MXFP4",
+          "repository": "Amazon-FMR/Ergo",
+          "revision": "368c86648a928e769539f3f720a42aa85450d1eb",
+          "format": "safetensors",
+          "download_size_bytes": 626061868552,
+          "file_count": 65,
+          "file_pattern": "model-{index:05d}-of-00065.safetensors",
+          "runtime_compatibility": [],
+          "runtime_status": "not-verified"
+        },
+        {
+          "id": "mxfp8",
+          "label": "MXFP8",
+          "repository": "Amazon-FMR/Ergo-mxfp8",
+          "revision": "badd2eca7a6b08fac13d11766c3b207084f7737c",
+          "format": "safetensors",
+          "download_size_bytes": 1167227747848,
+          "file_count": 65,
+          "file_pattern": "model-{index:05d}-of-00065.safetensors",
+          "runtime_compatibility": [],
+          "runtime_status": "not-verified"
+        },
+        {
+          "id": "bf16",
+          "label": "BF16",
+          "repository": "Amazon-FMR/Ergo-bf16",
+          "revision": "f47e685ec4b5095a0880e05cc514a4026859f9ed",
+          "format": "safetensors",
+          "download_size_bytes": 2215736638984,
+          "file_count": 65,
+          "file_pattern": "model-{index:05d}-of-00065.safetensors",
+          "runtime_compatibility": [],
+          "runtime_status": "not-verified"
+        }
+      ]
+    }
+  ]
+}
